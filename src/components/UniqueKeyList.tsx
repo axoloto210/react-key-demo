@@ -1,5 +1,4 @@
-import type { ExampleItem } from "../const";
-
+import type { ExampleItem } from "../types";
 
 export function UniqueKeyList({ array }: { array: ExampleItem[] }) {
   return array.map((item) => {
